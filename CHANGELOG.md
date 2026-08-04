@@ -16,6 +16,10 @@ The types of changes are:
 
 ## [Unreleased](https://github.com/ethyca/fideslang/compare/3.0.0...main)
 
+### Changed
+
+- Sync the default Data Use taxonomy in code (`default_taxonomy/data_uses.py` and the generated files in `data_files/`) with the restructured taxonomy already published in the docs and explorer, and remap `gvl/gvl_data_use_mapping.json` to the new data-use keys [#205](https://github.com/IABTechLab/fideslang/pull/205)
+
 ## [3.0.0](https://github.com/ethyca/fideslang/compare/2.2.2...3.0.0)
 
 ### Removed
