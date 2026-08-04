@@ -3,13 +3,204 @@ data_use:
   version_deprecated: null
   replaced_by: null
   is_default: true
+  fides_key: advertising_marketing
+  organization_fides_key: default_organization
+  tags: null
+  name: Advertising & Marketing
+  description: Enables marketing, promotion, advertising and sales activities for
+    the product, service, application or system.
+  parent_key: null
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: advertising_marketing.communications
+  organization_fides_key: default_organization
+  tags: null
+  name: Advertising Communications
+  description: Uses combined channels to message and market to a customer, user or
+    prospect.
+  parent_key: advertising_marketing
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: advertising_marketing.first_party
+  organization_fides_key: default_organization
+  tags: null
+  name: First-Party Advertising
+  description: Serves advertisements based on first party data collected or derived
+    about the user.
+  parent_key: advertising_marketing
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: advertising_marketing.frequency_capping
+  organization_fides_key: default_organization
+  tags: null
+  name: Frequency Capping
+  description: Restricts the number of times a specific advertisement is shown to
+    an individual.
+  parent_key: advertising_marketing
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: advertising_marketing.negative_targeting
+  organization_fides_key: default_organization
+  tags: null
+  name: Negative Targeting
+  description: Enforces rules used to ensure a certain audience or group is not targeted
+    by advertising.
+  parent_key: advertising_marketing
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: advertising_marketing.profiling
+  organization_fides_key: default_organization
+  tags: null
+  name: Advertising Profiling
+  description: Creates audience profiles for the purpose of targeted advertising
+  parent_key: advertising_marketing
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: advertising_marketing.serving
+  organization_fides_key: default_organization
+  tags: null
+  name: Ad Serving
+  description: Services to the delivery of advertising and content.
+  parent_key: advertising_marketing
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: advertising_marketing.third_party
+  organization_fides_key: default_organization
+  tags: null
+  name: Third-Party Advertising
+  description: Serves advertisements based on data within the system or joined with
+    data provided by 3rd parties.
+  parent_key: advertising_marketing
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: advertising_marketing.personalize
+  organization_fides_key: default_organization
+  tags: null
+  name: Personalized Advertising
+  description: Personalizes advertising content, profiles and systems presented to
+    the user.
+  parent_key: advertising_marketing
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: advertising_marketing.communications.email
+  organization_fides_key: default_organization
+  tags: null
+  name: Email Marketing Communications
+  description: Sends email marketing communications.
+  parent_key: advertising_marketing.communications
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: advertising_marketing.communications.sms
+  organization_fides_key: default_organization
+  tags: null
+  name: SMS Marketing Communications
+  description: Sends SMS marketing communications.
+  parent_key: advertising_marketing.communications
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: advertising_marketing.first_party.contextual
+  organization_fides_key: default_organization
+  tags: null
+  name: First-Party Contextual Advertising
+  description: Serves advertisements based on current content being viewed by the
+    user of the system or service.
+  parent_key: advertising_marketing.first_party
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: advertising_marketing.first_party.targeted
+  organization_fides_key: default_organization
+  tags: null
+  name: First-Party Targeted Advertising
+  description: Targets advertisements based on data collected or derived about the
+    user from use of the system.
+  parent_key: advertising_marketing.first_party
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: advertising_marketing.personalize.content
+  organization_fides_key: default_organization
+  tags: null
+  name: Personalized Content
+  description: Personalizes the content of the product, service, application or system.
+  parent_key: advertising_marketing.personalize
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: advertising_marketing.personalize.profiling
+  organization_fides_key: default_organization
+  tags: null
+  name: Personalized Profiling
+  description: Creates profiles for the purpose of serving content.
+  parent_key: advertising_marketing.personalize
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: advertising_marketing.personalize.system
+  organization_fides_key: default_organization
+  tags: null
+  name: Personalized System
+  description: Personalizes the system.
+  parent_key: advertising_marketing.personalize
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: advertising_marketing.third_party.targeted
+  organization_fides_key: default_organization
+  tags: null
+  name: Third-Party Targeted Advertising
+  description: Targets advertisements based on data within the system or joined with
+    data provided by 3rd parties.
+  parent_key: advertising_marketing.third_party
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
   fides_key: analytics
   organization_fides_key: default_organization
   tags: null
   name: Analytics
   description: Provides analytics for activities such as system and advertising performance
-    reporting, insights and fraud detection.
+    reporting, insights and advertising fraud detection.
   parent_key: null
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: analytics.ad_reporting
+  organization_fides_key: default_organization
+  tags: null
+  name: Ad Reporting
+  description: Provides analytics for reporting on advertising activity, such as performance
+    measurement, viewability, fraud detection, market research and campaign insights.
+  parent_key: analytics
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
@@ -17,41 +208,81 @@ data_use:
   fides_key: analytics.reporting
   organization_fides_key: default_organization
   tags: null
-  name: Analytics for Reporting
-  description: Provides analytics for general reporting such as system and advertising
-    performance.
+  name: Analytics Reporting
+  description: Provides analytics for general reporting, such as reporting on system
+    activity and performance.
   parent_key: analytics
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: analytics.reporting.ad_performance
+  fides_key: analytics.ad_reporting.measure_ad_performance
   organization_fides_key: default_organization
   tags: null
-  name: Analytics for Advertising Performance
+  name: Measure Ad Performance
   description: Provides analytics for reporting of advertising performance.
-  parent_key: analytics.reporting
+  parent_key: analytics.ad_reporting
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: analytics.reporting.content_performance
+  fides_key: analytics.ad_reporting.market_research
   organization_fides_key: default_organization
   tags: null
-  name: Analytics for Content Performance
+  name: Market Research
+  description: Provides analytics for reporting of market research.
+  parent_key: analytics.ad_reporting
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: analytics.ad_reporting.ad_fraud_detection
+  organization_fides_key: default_organization
+  tags: null
+  name: Ad Fraud Detection
+  description: Provides analytics for reporting on fraud detection.
+  parent_key: analytics.ad_reporting
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: analytics.ad_reporting.ad_viewability
+  organization_fides_key: default_organization
+  tags: null
+  name: Ad Viewability
+  description: Provides analytics for reporting on viewability of ads.
+  parent_key: analytics.ad_reporting
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: analytics.ad_reporting.content_performance
+  organization_fides_key: default_organization
+  tags: null
+  name: Content Performance Reporting
   description: Analytics for reporting on content performance.
-  parent_key: analytics.reporting
+  parent_key: analytics.ad_reporting
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: analytics.reporting.campaign_insights
+  fides_key: analytics.ad_reporting.campaign_insights
   organization_fides_key: default_organization
   tags: null
-  name: Analytics for Insights
+  name: Campaign Insights Reporting
   description: Provides analytics for reporting of campaign insights related to advertising
     and promotion activities.
-  parent_key: analytics.reporting
+  parent_key: analytics.ad_reporting
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: analytics.ad_reporting.ad_delivery_and_targeting
+  organization_fides_key: default_organization
+  tags: null
+  name: Ad Delivery & Targeting
+  description: Provides analytics for reporting on advertising delivery and targeting.
+  parent_key: analytics.ad_reporting
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
@@ -59,211 +290,74 @@ data_use:
   fides_key: analytics.reporting.system
   organization_fides_key: default_organization
   tags: null
-  name: Analytics for System Activity
+  name: System Reporting
   description: Provides analytics for reporting on system activity.
   parent_key: analytics.reporting
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: analytics.reporting.system.performance
+  fides_key: disclosure
   organization_fides_key: default_organization
   tags: null
-  name: Analytics for System Performance
-  description: Provides analytics for reporting on system performance.
-  parent_key: analytics.reporting.system
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: collect
-  organization_fides_key: default_organization
-  tags: null
-  name: Collect
-  description: Collects or stores data in order to use it for another purpose which
-    has not yet been expressly defined.
+  name: Disclosure
+  description: Provides information regarding whether the data is being transmitted
+    to other parties.
   parent_key: null
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: employment
+  fides_key: disclosure.third_party_sale
   organization_fides_key: default_organization
   tags: null
-  name: Employment
-  description: Processes data for the purpose of recruitment or employment and human
-    resources (HR) related activities.
-  parent_key: null
+  name: Disclosure of Third-Party Sale
+  description: Discloses data for cross-contextual/targeted advertising
+  parent_key: disclosure
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: employment.recruitment
+  fides_key: disclosure.outside_counsel
   organization_fides_key: default_organization
   tags: null
-  name: Employment Recruitment
-  description: Processes data of prospective employees for the purpose of recruitment.
-  parent_key: employment
+  name: Disclosure to Outside Counsel
+  description: Discloses data for legal obligations, including contracts, applicable
+    laws or regulations.
+  parent_key: disclosure
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: essential
+  fides_key: disclosure.law_enforcement
   organization_fides_key: default_organization
   tags: null
-  name: Essential
-  description: Operates the service or product, including legal obligations, support
-    and basic system operations.
-  parent_key: null
+  name: Disclosure to Law Enforcement
+  description: Discloses data for legal obligations arising out of law enforcement
+    requiring it for emergency purposes
+  parent_key: disclosure
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: essential.fraud_detection
+  fides_key: disclosure.share
   organization_fides_key: default_organization
   tags: null
-  name: Essential Fraud Detection
-  description: Detects possible fraud or misuse of the product, service, application
-    or system.
-  parent_key: essential
+  name: Information Sharing
+  description: Disclosures data for purposes of sharing data, such as for cross-contextual/targeted
+    advertising
+  parent_key: disclosure
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: essential.legal_obligation
+  fides_key: disclosure.sale
   organization_fides_key: default_organization
   tags: null
-  name: Essential Legal Obligation
-  description: Provides service to meet a legal or compliance obligation such as consent
-    management.
-  parent_key: essential
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: essential.service
-  organization_fides_key: default_organization
-  tags: null
-  name: Essential for Service
-  description: Provides the essential product, service, application or system, without
-    which the product/service would not be possible.
-  parent_key: essential
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: essential.service.authentication
-  organization_fides_key: default_organization
-  tags: null
-  name: Essential Service Authentication
-  description: Authenticate users to the product, service, application or system.
-  parent_key: essential.service
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: essential.service.notifications
-  organization_fides_key: default_organization
-  tags: null
-  name: Essential Service Notifications
-  description: Sends notifications about the product, service, application or system.
-  parent_key: essential.service
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: essential.service.operations
-  organization_fides_key: default_organization
-  tags: null
-  name: Essential for Operations
-  description: Essential to ensure the operation of the product, service, application
-    or system.
-  parent_key: essential.service
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: essential.service.payment_processing
-  organization_fides_key: default_organization
-  tags: null
-  name: Essential for Payment Processing
-  description: Essential to processes payments for the product, service, application
-    or system.
-  parent_key: essential.service
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: essential.service.security
-  organization_fides_key: default_organization
-  tags: null
-  name: Essential for Security
-  description: Essential to provide security for the product, service, application
-    or system
-  parent_key: essential.service
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: essential.service.upgrades
-  organization_fides_key: default_organization
-  tags: null
-  name: Essential for Service Upgrades
-  description: Provides timely system upgrade information options.
-  parent_key: essential.service
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: essential.service.notifications.email
-  organization_fides_key: default_organization
-  tags: null
-  name: Essential Email Service Notifications
-  description: Sends email notifications about the product, service, application or
-    system.
-  parent_key: essential.service.notifications
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: essential.service.notifications.sms
-  organization_fides_key: default_organization
-  tags: null
-  name: Essential SMS Service Notifications
-  description: Sends SMS notifications about the product, service, application or
-    system.
-  parent_key: essential.service.notifications
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: essential.service.operations.support
-  organization_fides_key: default_organization
-  tags: null
-  name: Essential for Operations Support
-  description: Provides support for the product, service, application or system.
-  parent_key: essential.service.operations
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: essential.service.operations.improve
-  organization_fides_key: default_organization
-  tags: null
-  name: Essential for Support Improvement
-  description: Essential to optimize and improve support for the product, service,
-    application or system.
-  parent_key: essential.service.operations
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: finance
-  organization_fides_key: default_organization
-  tags: null
-  name: Finance
-  description: Enables finance and accounting activities such as audits and tax reporting.
-  parent_key: null
+  name: Information Sale
+  description: Disclosures data for purposes of sharing data, such as for cross-contextual/targeted
+    advertising or for purposes of selling the data for monetary value
+  parent_key: disclosure
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
@@ -272,299 +366,291 @@ data_use:
   organization_fides_key: default_organization
   tags: null
   name: Functional
-  description: Used for specific, necessary, and legitimate purposes
+  description: Facilitates enhanced operations for the service or product, including
+    personalization.
   parent_key: null
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: functional.storage
+  fides_key: functional.personalization
   organization_fides_key: default_organization
   tags: null
-  name: Local Data Storage
-  description: Stores or accesses information from the device as needed when using
-    a product, service, application, or system
+  name: Personalization
+  description: Functions relating to personalizing the services, products, applications
+    or systems.
   parent_key: functional
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: functional.service
+  fides_key: functional.security
   organization_fides_key: default_organization
   tags: null
-  name: Service
-  description: Functions relating to provided services, products, applications or
-    systems.
+  name: Enhanced Security
+  description: Enhancing security of the services, products, applications or systems.
   parent_key: functional
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: functional.service.improve
+  fides_key: functional.performance
   organization_fides_key: default_organization
   tags: null
-  name: Improve Service
-  description: Improves the specific product, service, application or system.
-  parent_key: functional.service
+  name: Performance Optimmization
+  description: Enhancing performance of the services, products, applications or systems.
+  parent_key: functional
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: marketing
+  fides_key: necessary
   organization_fides_key: default_organization
   tags: null
-  name: Marketing
-  description: Enables marketing, promotion, advertising and sales activities for
-    the product, service, application or system.
+  name: Necessary
+  description: Provides essential functions such as legal compliance, security, basic
+    system operations and support that the product or service requires to operate
+    and to meet legal and security requirements.
   parent_key: null
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: marketing.advertising
-  organization_fides_key: default_organization
-  tags: null
-  name: Advertising, Marketing or Promotion
-  description: Advertises or promotes the product, service, application or system
-    and associated services.
-  parent_key: marketing
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: marketing.communications
-  organization_fides_key: default_organization
-  tags: null
-  name: Marketing Communications
-  description: Uses combined channels to message and market to a customer, user or
-    prospect.
-  parent_key: marketing
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: marketing.advertising.first_party
-  organization_fides_key: default_organization
-  tags: null
-  name: First Party Advertising
-  description: Serves advertisements based on first party data collected or derived
-    about the user.
-  parent_key: marketing.advertising
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: marketing.advertising.frequency_capping
-  organization_fides_key: default_organization
-  tags: null
-  name: Frequency Capping
-  description: Restricts the number of times a specific advertisement is shown to
-    an individual.
-  parent_key: marketing.advertising
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: marketing.advertising.negative_targeting
-  organization_fides_key: default_organization
-  tags: null
-  name: Negative Targeting
-  description: Enforces rules used to ensure a certain audience or group is not targeted
-    by advertising.
-  parent_key: marketing.advertising
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: marketing.advertising.profiling
-  organization_fides_key: default_organization
-  tags: null
-  name: Profiling for Advertising
-  description: Creates audience profiles for the purpose of targeted advertising
-  parent_key: marketing.advertising
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: marketing.advertising.serving
-  organization_fides_key: default_organization
-  tags: null
-  name: Essential for Serving Ads
-  description: Essential to the delivery of advertising and content.
-  parent_key: marketing.advertising
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: marketing.advertising.third_party
-  organization_fides_key: default_organization
-  tags: null
-  name: Third Party Advertising
-  description: Serves advertisements based on data within the system or joined with
-    data provided by 3rd parties.
-  parent_key: marketing.advertising
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: marketing.advertising.first_party.contextual
-  organization_fides_key: default_organization
-  tags: null
-  name: First Party Contextual Advertising
-  description: Serves advertisements based on current content being viewed by the
-    user of the system or service.
-  parent_key: marketing.advertising.first_party
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: marketing.advertising.first_party.targeted
-  organization_fides_key: default_organization
-  tags: null
-  name: First Party Personalized Advertising
-  description: Targets advertisements based on data collected or derived about the
-    user from use of the system.
-  parent_key: marketing.advertising.first_party
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: marketing.advertising.third_party.targeted
-  organization_fides_key: default_organization
-  tags: null
-  name: Third Party Targeted Advertising
-  description: Targets advertisements based on data within the system or joined with
-    data provided by 3rd parties.
-  parent_key: marketing.advertising.third_party
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: marketing.communications.email
-  organization_fides_key: default_organization
-  tags: null
-  name: Marketing Email Communications
-  description: Sends email marketing communications.
-  parent_key: marketing.communications
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: marketing.communications.sms
-  organization_fides_key: default_organization
-  tags: null
-  name: Marketing SMS Communications
-  description: Sends SMS marketing communications.
-  parent_key: marketing.communications
-- version_added: 2.0.0
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: operations
+  fides_key: necessary.operations
   organization_fides_key: default_organization
   tags: null
   name: Operations
-  description: Supports business processes necessary to the organization's operation.
-  parent_key: null
+  description: Provides essential functions such as legal compliance, security, basic
+    system operations, and support. Without the 'necessary' data use, the product
+    or service cannot operate or meet legal and security requirements
+  parent_key: necessary
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: personalize
+  fides_key: necessary.fraud_detection
   organization_fides_key: default_organization
   tags: null
-  name: Personalize
-  description: Personalizes the product, service, application or system.
-  parent_key: null
+  name: Fraud Detection
+  description: Detects possible fraud or misuse of the product, service, application
+    or system.
+  parent_key: necessary
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: personalize.content
+  fides_key: necessary.legal_obligation
   organization_fides_key: default_organization
   tags: null
-  name: Content Personalization
-  description: Personalizes the content of the product, service, application or system.
-  parent_key: personalize
+  name: Legal Obligation
+  description: Provides service to meet a legal or compliance obligation such as consent
+    management.
+  parent_key: necessary
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: personalize.system
+  fides_key: necessary.employment
   organization_fides_key: default_organization
   tags: null
-  name: System Personalization
-  description: Personalizes the system.
-  parent_key: personalize
-- version_added: 2.1.1
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: personalize.content.limited
-  organization_fides_key: default_organization
-  tags: null
-  name: Limited Content Personalization
-  description: Uses limited data for the purpose of serving content.
-  parent_key: personalize.content
-- version_added: 2.1.1
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: personalize.content.profiling
-  organization_fides_key: default_organization
-  tags: null
-  name: Profiling for Personalization
-  description: Creates profiles for the purpose of serving content.
-  parent_key: personalize.content
-- version_added: 2.1.1
-  version_deprecated: null
-  replaced_by: null
-  is_default: true
-  fides_key: personalize.content.profiled
-  organization_fides_key: default_organization
-  tags: null
-  name: Targeted Content Personalization
-  description: Uses profiles for the purpose of serving content.
-  parent_key: personalize.content
+  name: Employment
+  description: Provides essential activities for employment.
+  parent_key: necessary
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: sales
+  fides_key: necessary.employment.hr
   organization_fides_key: default_organization
   tags: null
-  name: Sales
-  description: Supports sales activities such as communications and outreach.
-  parent_key: null
+  name: Human Resources
+  description: Essential human resources activites for an organization.
+  parent_key: necessary.employment
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: third_party_sharing
+  fides_key: necessary.employment.hr.hiring
   organization_fides_key: default_organization
   tags: null
-  name: Third Party Sharing
-  description: Transfers data to third parties outside of the system or service's
-    scope.
-  parent_key: null
+  name: Hiring
+  description: Essential hiring activities for an organization.
+  parent_key: necessary.employment.hr
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: third_party_sharing.legal_obligation
+  fides_key: necessary.legal_obligation.hold
   organization_fides_key: default_organization
   tags: null
-  name: Sharing for Legal Obligation
-  description: Shares data for legal obligations, including contracts, applicable
-    laws or regulations.
-  parent_key: third_party_sharing
+  name: Legal Hold
+  description: Provides service to meet a legal hold.
+  parent_key: necessary.legal_obligation
 - version_added: 2.0.0
   version_deprecated: null
   replaced_by: null
   is_default: true
-  fides_key: train_ai_system
+  fides_key: necessary.legal_obligation.age_verification
   organization_fides_key: default_organization
   tags: null
-  name: Train AI System
-  description: Trains an AI system or data model for machine learning.
-  parent_key: null
+  name: Age Verification
+  description: Provides service to verify minimum legal age.
+  parent_key: necessary.legal_obligation
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: necessary.legal_obligation.content_moderation
+  organization_fides_key: default_organization
+  tags: null
+  name: Content Moderation
+  description: Provides service to moderate content.
+  parent_key: necessary.legal_obligation
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: necessary.legal_obligation.dsr
+  organization_fides_key: default_organization
+  tags: null
+  name: DSR/Privacy Request
+  description: Provides service to meet a data subject rights request.
+  parent_key: necessary.legal_obligation
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: necessary.operations.support
+  organization_fides_key: default_organization
+  tags: null
+  name: Operations Support
+  description: Provides support for the product, service, application or system.
+  parent_key: necessary.operations
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: necessary.operations.improve
+  organization_fides_key: default_organization
+  tags: null
+  name: Operations Improvement
+  description: Necessary to optimize and improve support for the product, service,
+    application or system.
+  parent_key: necessary.operations
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: necessary.operations.quality_assurance
+  organization_fides_key: default_organization
+  tags: null
+  name: Quality Assuarance
+  description: Necessary to provide quality assurance for the product, service, application,
+    or system.
+  parent_key: necessary.operations
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: necessary.operations.debugging
+  organization_fides_key: default_organization
+  tags: null
+  name: Operations Debugging
+  description: Necessary to debug the product, service, application, or system.
+  parent_key: necessary.operations
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: necessary.operations.authentication
+  organization_fides_key: default_organization
+  tags: null
+  name: Service Authentication
+  description: Authenticate users to the product, service, application or system.
+  parent_key: necessary.operations
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: necessary.operations.notifications
+  organization_fides_key: default_organization
+  tags: null
+  name: Service Notifications
+  description: Sends notifications about the product, service, application or system.
+  parent_key: necessary.operations
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: necessary.operations.payment_processing
+  organization_fides_key: default_organization
+  tags: null
+  name: Payment Processing
+  description: necessary to processes payments for the product, service, application
+    or system.
+  parent_key: necessary.operations
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: necessary.operations.security
+  organization_fides_key: default_organization
+  tags: null
+  name: Service Security
+  description: necessary to provide security for the product, service, application
+    or system
+  parent_key: necessary.operations
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: necessary.operations.upgrades
+  organization_fides_key: default_organization
+  tags: null
+  name: Service Upgrades
+  description: Provides timely system upgrade information options.
+  parent_key: necessary.operations
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: necessary.operations.website_use
+  organization_fides_key: default_organization
+  tags: null
+  name: Operational Website Use
+  description: Provides information relating to how consumers use the website, product,
+    service, application, or system.
+  parent_key: necessary.operations
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: necessary.operations.survey
+  organization_fides_key: default_organization
+  tags: null
+  name: Operational Survey
+  description: Information relating to surveys provided to assist with improving the
+    website, product, service, application or systems.
+  parent_key: necessary.operations
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: necessary.operations.notifications.email
+  organization_fides_key: default_organization
+  tags: null
+  name: Email Notifications
+  description: Sends email notifications about the product, service, application or
+    system.
+  parent_key: necessary.operations.notifications
+- version_added: 2.0.0
+  version_deprecated: null
+  replaced_by: null
+  is_default: true
+  fides_key: necessary.operations.notifications.sms
+  organization_fides_key: default_organization
+  tags: null
+  name: SMS Notifications
+  description: Sends SMS notifications about the product, service, application or
+    system.
+  parent_key: necessary.operations.notifications

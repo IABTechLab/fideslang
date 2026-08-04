@@ -12,24 +12,24 @@ from fideslang.gvl import (
 
 
 def test_purpose_to_data_use():
-    assert purpose_to_data_use(1) == ["functional.storage"]
-    assert purpose_to_data_use(1, False) == [
-        "functional.storage"
-    ]  # assert False is the default
+    # Purposes 1 (store/access on a device) and 11 (use limited data to select
+    # content) have no equivalent in the restructured taxonomy yet.
+    assert purpose_to_data_use(1) == []
+    assert purpose_to_data_use(1, False) == []  # assert False is the default
 
     # testing special purpose lookup
     assert purpose_to_data_use(1, True) == [
-        "essential.fraud_detection",
-        "essential.service.security",
+        "necessary.fraud_detection",
+        "necessary.operations.security",
     ]
 
     # let's test one other purpose just to be comprehensive
     assert purpose_to_data_use(4) == [
-        "marketing.advertising.first_party.targeted",
-        "marketing.advertising.third_party.targeted",
+        "advertising_marketing.first_party.targeted",
+        "advertising_marketing.third_party.targeted",
     ]
 
-    assert purpose_to_data_use(11) == ["personalize.content.limited"]
+    assert purpose_to_data_use(11) == []
 
     # assert invalid uses raise KeyErrors
     with pytest.raises(KeyError):
